@@ -7,5 +7,4 @@
 
 
 ## 브랜치 변경
-(https://goddaehee.tistory.com/274)
-브랜치 확인은 필수..
+[브랜치 확인은 필수..](https://goddaehee.tistory.com/274)
