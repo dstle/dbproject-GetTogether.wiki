@@ -8,3 +8,8 @@
 
 ## 브랜치 변경
 [브랜치 확인은 필수..](https://goddaehee.tistory.com/274)
+
+## auto CRLF 설정하기
+맥이랑 윈도우가 개행을 다르게 처리해서 문제가 생기므로 반드시 설정해주세요! 안그러면 맥이 보낸 코드를 윈도우가 못읽는 대참사가 발생함!
+
+[같은 방식으로 처리하게 하기](https://www.lesstif.com/gitbook/git-crlf-20776404.html)
